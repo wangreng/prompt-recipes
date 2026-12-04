@@ -1,0 +1,634 @@
+{
+ "desktop": {
+  "vw": 1440,
+  "vh": 900,
+  "scrollW": 1440,
+  "scrollH": 6298,
+  "blocks": {
+   "hero": {
+    "x": 86,
+    "y": 441,
+    "w": 662,
+    "h": 106,
+    "bottom": 547,
+    "right": 749,
+    "onFirst": true,
+    "whole": true,
+    "inWidth": true
+   },
+   "plate": {
+    "x": 950,
+    "y": 225,
+    "w": 374,
+    "h": 409,
+    "bottom": 633,
+    "right": 1325,
+    "onFirst": true,
+    "whole": true,
+    "inWidth": true
+   },
+   "agent": {
+    "x": 86,
+    "y": 737,
+    "w": 1267,
+    "h": 153,
+    "bottom": 889,
+    "right": 1354,
+    "onFirst": true,
+    "whole": true,
+    "inWidth": true
+   },
+   "step1": {
+    "x": 86,
+    "y": 1488,
+    "w": 365,
+    "h": 171,
+    "bottom": 1659,
+    "right": 451,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step2": {
+    "x": 538,
+    "y": 1473,
+    "w": 365,
+    "h": 306,
+    "bottom": 1779,
+    "right": 902,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step3": {
+    "x": 989,
+    "y": 1507,
+    "w": 365,
+    "h": 157,
+    "bottom": 1664,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step4": {
+    "x": 538,
+    "y": 2085,
+    "w": 365,
+    "h": 268,
+    "bottom": 2353,
+    "right": 902,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step5": {
+    "x": 989,
+    "y": 2114,
+    "w": 365,
+    "h": 159,
+    "bottom": 2272,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-geo": {
+    "x": 86,
+    "y": 2887,
+    "w": 528,
+    "h": 274,
+    "bottom": 3161,
+    "right": 614,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-ill": {
+    "x": 730,
+    "y": 2887,
+    "w": 624,
+    "h": 562,
+    "bottom": 3449,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-styles": {
+    "x": 86,
+    "y": 3696,
+    "w": 1267,
+    "h": 264,
+    "bottom": 3960,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-type": {
+    "x": 86,
+    "y": 4208,
+    "w": 346,
+    "h": 129,
+    "bottom": 4337,
+    "right": 432,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-layout": {
+    "x": 547,
+    "y": 4227,
+    "w": 346,
+    "h": 129,
+    "bottom": 4356,
+    "right": 893,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-deps": {
+    "x": 1008,
+    "y": 4193,
+    "w": 346,
+    "h": 106,
+    "bottom": 4299,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "card1": {
+    "x": 86,
+    "y": 4895,
+    "w": 384,
+    "h": 566,
+    "bottom": 5461,
+    "right": 470,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "card2": {
+    "x": 547,
+    "y": 4919,
+    "w": 365,
+    "h": 460,
+    "bottom": 5379,
+    "right": 912,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "card3": {
+    "x": 998,
+    "y": 4881,
+    "w": 355,
+    "h": 454,
+    "bottom": 5334,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "quick": {
+    "x": 86,
+    "y": 5627,
+    "w": 576,
+    "h": 327,
+    "bottom": 5954,
+    "right": 662,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "made": {
+    "x": 778,
+    "y": 5656,
+    "w": 576,
+    "h": 197,
+    "bottom": 5852,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "colophon": {
+    "x": 86,
+    "y": 6173,
+    "w": 1267,
+    "h": 41,
+    "bottom": 6214,
+    "right": 1354,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   }
+  },
+  "imgs": [
+   {
+    "src": "map-desktop.webp",
+    "ok": true,
+    "w": 1800,
+    "h": 7872
+   },
+   {
+    "src": "japan.webp",
+    "ok": true,
+    "w": 1540,
+    "h": 1400
+   },
+   {
+    "src": "elements.webp",
+    "ok": true,
+    "w": 1800,
+    "h": 1200
+   },
+   {
+    "src": "style-gouache-stage.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-editorial-infographic.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-collage-atlas.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-nocturne.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-watercolor-field.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-paper-relief.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "card-japan.webp",
+    "ok": true,
+    "w": 720,
+    "h": 655
+   },
+   {
+    "src": "card-italy.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "card-sichuan.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   }
+  ],
+  "copy": {
+   "x": 86,
+   "y": 860,
+   "w": 147,
+   "h": 30,
+   "bottom": 889,
+   "right": 233
+  },
+  "fonts": [
+   "Kevin Serif 700",
+   "Kevin Sans 400",
+   "Kevin Sans 700"
+  ],
+  "errors": []
+ },
+ "mobile": {
+  "vw": 390,
+  "vh": 844,
+  "scrollW": 390,
+  "scrollH": 9231,
+  "blocks": {
+   "hero": {
+    "x": 47,
+    "y": 250,
+    "w": 296,
+    "h": 118,
+    "bottom": 367,
+    "right": 343,
+    "onFirst": true,
+    "whole": true,
+    "inWidth": true
+   },
+   "plate": {
+    "x": 51,
+    "y": 943,
+    "w": 289,
+    "h": 339,
+    "bottom": 1282,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "agent": {
+    "x": 47,
+    "y": 410,
+    "w": 296,
+    "h": 416,
+    "bottom": 826,
+    "right": 343,
+    "onFirst": true,
+    "whole": true,
+    "inWidth": true
+   },
+   "step1": {
+    "x": 51,
+    "y": 1619,
+    "w": 289,
+    "h": 185,
+    "bottom": 1804,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step2": {
+    "x": 47,
+    "y": 1984,
+    "w": 289,
+    "h": 331,
+    "bottom": 2315,
+    "right": 335,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step3": {
+    "x": 55,
+    "y": 2487,
+    "w": 289,
+    "h": 172,
+    "bottom": 2659,
+    "right": 343,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step4": {
+    "x": 51,
+    "y": 2830,
+    "w": 289,
+    "h": 278,
+    "bottom": 3108,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "step5": {
+    "x": 47,
+    "y": 3279,
+    "w": 289,
+    "h": 173,
+    "bottom": 3453,
+    "right": 335,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-geo": {
+    "x": 51,
+    "y": 3747,
+    "w": 289,
+    "h": 351,
+    "bottom": 4098,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-ill": {
+    "x": 47,
+    "y": 4238,
+    "w": 289,
+    "h": 445,
+    "bottom": 4683,
+    "right": 335,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-styles": {
+    "x": 55,
+    "y": 4816,
+    "w": 289,
+    "h": 413,
+    "bottom": 5229,
+    "right": 343,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-type": {
+    "x": 51,
+    "y": 5486,
+    "w": 289,
+    "h": 123,
+    "bottom": 5609,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-layout": {
+    "x": 47,
+    "y": 5741,
+    "w": 289,
+    "h": 144,
+    "bottom": 5886,
+    "right": 335,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "fact-deps": {
+    "x": 55,
+    "y": 6018,
+    "w": 289,
+    "h": 101,
+    "bottom": 6119,
+    "right": 343,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "card1": {
+    "x": 51,
+    "y": 6416,
+    "w": 289,
+    "h": 469,
+    "bottom": 6885,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "card2": {
+    "x": 47,
+    "y": 6956,
+    "w": 289,
+    "h": 399,
+    "bottom": 7355,
+    "right": 335,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "card3": {
+    "x": 55,
+    "y": 7488,
+    "w": 289,
+    "h": 422,
+    "bottom": 7909,
+    "right": 343,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "quick": {
+    "x": 51,
+    "y": 8050,
+    "w": 289,
+    "h": 418,
+    "bottom": 8468,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "made": {
+    "x": 47,
+    "y": 8600,
+    "w": 289,
+    "h": 302,
+    "bottom": 8903,
+    "right": 335,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   },
+   "colophon": {
+    "x": 51,
+    "y": 9035,
+    "w": 289,
+    "h": 138,
+    "bottom": 9173,
+    "right": 339,
+    "onFirst": false,
+    "whole": false,
+    "inWidth": true
+   }
+  },
+  "imgs": [
+   {
+    "src": "map-desktop.webp",
+    "ok": true,
+    "w": 600,
+    "h": 14202
+   },
+   {
+    "src": "japan.webp",
+    "ok": true,
+    "w": 1540,
+    "h": 1400
+   },
+   {
+    "src": "elements.webp",
+    "ok": true,
+    "w": 1800,
+    "h": 1200
+   },
+   {
+    "src": "style-gouache-stage.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-editorial-infographic.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-collage-atlas.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-nocturne.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-watercolor-field.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "style-paper-relief.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "card-japan.webp",
+    "ok": true,
+    "w": 720,
+    "h": 655
+   },
+   {
+    "src": "card-italy.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   },
+   {
+    "src": "card-sichuan.webp",
+    "ok": true,
+    "w": 720,
+    "h": 480
+   }
+  ],
+  "copy": {
+   "x": 47,
+   "y": 503,
+   "w": 140,
+   "h": 28,
+   "bottom": 532,
+   "right": 187
+  },
+  "fonts": [
+   "Kevin Serif 700",
+   "Kevin Sans 400",
+   "Kevin Sans 700"
+  ],
+  "errors": []
+ }
+}

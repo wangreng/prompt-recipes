@@ -1,0 +1,44 @@
+const path = require('path');
+const fs = require('fs');
+const EL = require(path.join(__dirname, '..', '..', 'kit', 'src', 'elements.js'));
+const names = Object.keys(EL.ELEMENT_BOUNDS);
+const cols = 13, rows = 5, cw = 21.6, ch = 34.5, x0 = 9.6, y0 = 15;
+const out = [];
+out.push('# Specimen plate: all 65 built-in illustrations with their names (type keys for elements:).');
+out.push('# Rendered by: npx handdrawn-map render specs/elements-sheet.yaml -o build/png/elements.png --ppm 6');
+out.push('schemaVersion: 1');
+out.push('meta:');
+out.push('  id: elements-sheet');
+out.push('  title: handdrawn-map-kit — the 65 illustrations');
+out.push('  lang: en');
+out.push('  seed: elements-sheet-1');
+out.push('canvas:');
+out.push('  w: 300');
+out.push('  h: 200');
+out.push('  ppm: 6');
+out.push('  border: true');
+out.push('style:');
+out.push('  preset: vintage-atlas');
+out.push('elements:');
+const labels = [];
+names.forEach((n, i) => {
+  const c = i % cols, r = Math.floor(i / cols);
+  const b = EL.ELEMENT_BOUNDS[n];
+  const w = b.x1 - b.x0, h = b.y1 - b.y0;
+  const s = +Math.min(15 / w, 14 / h, 0.85).toFixed(2);
+  const cx = +(x0 + c * cw + cw / 2).toFixed(1);
+  const base = +(y0 + r * ch + 21).toFixed(1);
+  // centre the bounding box horizontally on the cell centre
+  const x = +(cx - (b.x0 + b.x1) / 2 * s).toFixed(1);
+  out.push(`  - { id: ${n}, type: ${n}, x: ${x}, y: ${base}, scale: ${s} }`);
+  // hahoeMask is drawn below its anchor, so its name sits a little lower
+  labels.push(`  - { id: ${n}-name, text: ${n}, x: ${cx}, y: ${base + (n === 'hahoeMask' ? 7.8 : 6.6)}, size: 1.75, face: sans, align: center, fixed: true }`);
+});
+out.push('labels:');
+out.push("  - { id: plate-title, text: 'PLATE II · THE 65 ILLUSTRATIONS', x: 150, y: 13.8, size: 2.6, face: serif-bold, align: center, fixed: true }");
+out.push(...labels);
+out.push('layout:');
+out.push('  autoPlace: false');
+out.push('  avoidOverlap: false');
+fs.writeFileSync(path.join(__dirname, '..', '..', 'specs', 'elements-sheet.yaml'), out.join('\n') + '\n');
+console.log(names.length);

@@ -1,0 +1,151 @@
+# Specimen plate: all 65 built-in illustrations with their names (type keys for elements:).
+# Rendered by: npx handdrawn-map render specs/elements-sheet.yaml -o build/png/elements.png --ppm 6
+schemaVersion: 1
+meta:
+  id: elements-sheet
+  title: handdrawn-map-kit — the 65 illustrations
+  lang: en
+  seed: elements-sheet-1
+canvas:
+  w: 300
+  h: 200
+  ppm: 6
+  border: true
+style:
+  preset: vintage-atlas
+elements:
+  - { id: tree, type: tree, x: 20.5, y: 36, scale: 0.85 }
+  - { id: sakura, type: sakura, x: 41.9, y: 36, scale: 0.85 }
+  - { id: pine, type: pine, x: 63.6, y: 36, scale: 0.85 }
+  - { id: bamboo, type: bamboo, x: 85.2, y: 36, scale: 0.8 }
+  - { id: mountain, type: mountain, x: 106.8, y: 36, scale: 0.46 }
+  - { id: onsen, type: onsen, x: 128.4, y: 36, scale: 0.69 }
+  - { id: torii, type: torii, x: 150, y: 36, scale: 0.77 }
+  - { id: pagoda, type: pagoda, x: 171.6, y: 36, scale: 0.61 }
+  - { id: castle, type: castle, x: 193.2, y: 36, scale: 0.61 }
+  - { id: tokyoTower, type: tokyoTower, x: 214.8, y: 36, scale: 0.48 }
+  - { id: house, type: house, x: 236.4, y: 36, scale: 0.85 }
+  - { id: lighthouse, type: lighthouse, x: 258, y: 36, scale: 0.69 }
+  - { id: shinkansen, type: shinkansen, x: 279.4, y: 36, scale: 0.45 }
+  - { id: sailboat, type: sailboat, x: 20.4, y: 70.5, scale: 0.77 }
+  - { id: whale, type: whale, x: 40.8, y: 70.5, scale: 0.6 }
+  - { id: shibaInu, type: shibaInu, x: 63.2, y: 70.5, scale: 0.85 }
+  - { id: deer, type: deer, x: 86.3, y: 70.5, scale: 0.8 }
+  - { id: crane, type: crane, x: 107.3, y: 70.5, scale: 0.81 }
+  - { id: koi, type: koi, x: 127.3, y: 70.5, scale: 0.85 }
+  - { id: foodBowl, type: foodBowl, x: 149.7, y: 70.5, scale: 0.8 }
+  - { id: sushi, type: sushi, x: 171.6, y: 70.5, scale: 0.85 }
+  - { id: onigiri, type: onigiri, x: 193.2, y: 70.5, scale: 0.85 }
+  - { id: dango, type: dango, x: 216.4, y: 70.5, scale: 0.85 }
+  - { id: matcha, type: matcha, x: 236.4, y: 70.5, scale: 0.85 }
+  - { id: daruma, type: daruma, x: 258, y: 70.5, scale: 0.85 }
+  - { id: koinobori, type: koinobori, x: 275.8, y: 70.5, scale: 0.61 }
+  - { id: origamiCrane, type: origamiCrane, x: 20.4, y: 105, scale: 0.85 }
+  - { id: sumoRing, type: sumoRing, x: 42, y: 105, scale: 0.55 }
+  - { id: palaceGate, type: palaceGate, x: 63.6, y: 105, scale: 0.52 }
+  - { id: hillTower, type: hillTower, x: 85.2, y: 105, scale: 0.45 }
+  - { id: hanok, type: hanok, x: 106.8, y: 105, scale: 0.71 }
+  - { id: onggi, type: onggi, x: 128.2, y: 105, scale: 0.75 }
+  - { id: bibimbap, type: bibimbap, x: 150, y: 105, scale: 0.83 }
+  - { id: gimbap, type: gimbap, x: 171.6, y: 105, scale: 0.85 }
+  - { id: dolHareubang, type: dolHareubang, x: 193.2, y: 105, scale: 0.76 }
+  - { id: mugunghwa, type: mugunghwa, x: 214.8, y: 105, scale: 0.85 }
+  - { id: turtleShip, type: turtleShip, x: 237.2, y: 105, scale: 0.53 }
+  - { id: stoneObservatory, type: stoneObservatory, x: 258, y: 105, scale: 0.85 }
+  - { id: tiger, type: tiger, x: 278.8, y: 105, scale: 0.84 }
+  - { id: crab, type: crab, x: 20.4, y: 139.5, scale: 0.85 }
+  - { id: tangerine, type: tangerine, x: 42, y: 139.5, scale: 0.85 }
+  - { id: hahoeMask, type: hahoeMask, x: 63.6, y: 139.5, scale: 0.85 }
+  - { id: hanbok, type: hanbok, x: 85.2, y: 139.5, scale: 0.33 }
+  - { id: pavilion, type: pavilion, x: 106.8, y: 139.5, scale: 0.79 }
+  - { id: greatWall, type: greatWall, x: 128.4, y: 139.5, scale: 0.58 }
+  - { id: archBridge, type: archBridge, x: 150, y: 139.5, scale: 0.6 }
+  - { id: lantern, type: lantern, x: 171.6, y: 139.5, scale: 0.85 }
+  - { id: panda, type: panda, x: 192.9, y: 139.5, scale: 0.85 }
+  - { id: dumplings, type: dumplings, x: 214.8, y: 139.5, scale: 0.85 }
+  - { id: teapot, type: teapot, x: 236.1, y: 139.5, scale: 0.85 }
+  - { id: cathedral, type: cathedral, x: 258, y: 139.5, scale: 0.59 }
+  - { id: europeanCastle, type: europeanCastle, x: 279.6, y: 139.5, scale: 0.6 }
+  - { id: windmill, type: windmill, x: 20.4, y: 174, scale: 0.68 }
+  - { id: romanArch, type: romanArch, x: 42, y: 174, scale: 0.71 }
+  - { id: vineyard, type: vineyard, x: 63.6, y: 174, scale: 0.75 }
+  - { id: oliveTree, type: oliveTree, x: 85.2, y: 174, scale: 0.85 }
+  - { id: cheeseWine, type: cheeseWine, x: 106.8, y: 174, scale: 0.85 }
+  - { id: palmTree, type: palmTree, x: 128, y: 174, scale: 0.83 }
+  - { id: volcano, type: volcano, x: 150, y: 174, scale: 0.52 }
+  - { id: waterfall, type: waterfall, x: 171.6, y: 174, scale: 0.71 }
+  - { id: train, type: train, x: 193.1, y: 174, scale: 0.57 }
+  - { id: ship, type: ship, x: 214.8, y: 174, scale: 0.6 }
+  - { id: hotAirBalloon, type: hotAirBalloon, x: 236.4, y: 174, scale: 0.68 }
+  - { id: fish, type: fish, x: 257.6, y: 174, scale: 0.85 }
+  - { id: yurt, type: yurt, x: 279.6, y: 174, scale: 0.79 }
+labels:
+  - { id: plate-title, text: 'PLATE II · THE 65 ILLUSTRATIONS', x: 150, y: 13.8, size: 2.6, face: serif-bold, align: center, fixed: true }
+  - { id: tree-name, text: tree, x: 20.4, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: sakura-name, text: sakura, x: 42, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: pine-name, text: pine, x: 63.6, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: bamboo-name, text: bamboo, x: 85.2, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: mountain-name, text: mountain, x: 106.8, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: onsen-name, text: onsen, x: 128.4, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: torii-name, text: torii, x: 150, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: pagoda-name, text: pagoda, x: 171.6, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: castle-name, text: castle, x: 193.2, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: tokyoTower-name, text: tokyoTower, x: 214.8, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: house-name, text: house, x: 236.4, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: lighthouse-name, text: lighthouse, x: 258, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: shinkansen-name, text: shinkansen, x: 279.6, y: 42.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: sailboat-name, text: sailboat, x: 20.4, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: whale-name, text: whale, x: 42, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: shibaInu-name, text: shibaInu, x: 63.6, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: deer-name, text: deer, x: 85.2, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: crane-name, text: crane, x: 106.8, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: koi-name, text: koi, x: 128.4, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: foodBowl-name, text: foodBowl, x: 150, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: sushi-name, text: sushi, x: 171.6, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: onigiri-name, text: onigiri, x: 193.2, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: dango-name, text: dango, x: 214.8, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: matcha-name, text: matcha, x: 236.4, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: daruma-name, text: daruma, x: 258, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: koinobori-name, text: koinobori, x: 279.6, y: 77.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: origamiCrane-name, text: origamiCrane, x: 20.4, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: sumoRing-name, text: sumoRing, x: 42, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: palaceGate-name, text: palaceGate, x: 63.6, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: hillTower-name, text: hillTower, x: 85.2, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: hanok-name, text: hanok, x: 106.8, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: onggi-name, text: onggi, x: 128.4, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: bibimbap-name, text: bibimbap, x: 150, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: gimbap-name, text: gimbap, x: 171.6, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: dolHareubang-name, text: dolHareubang, x: 193.2, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: mugunghwa-name, text: mugunghwa, x: 214.8, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: turtleShip-name, text: turtleShip, x: 236.4, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: stoneObservatory-name, text: stoneObservatory, x: 258, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: tiger-name, text: tiger, x: 279.6, y: 111.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: crab-name, text: crab, x: 20.4, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: tangerine-name, text: tangerine, x: 42, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: hahoeMask-name, text: hahoeMask, x: 63.6, y: 147.3, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: hanbok-name, text: hanbok, x: 85.2, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: pavilion-name, text: pavilion, x: 106.8, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: greatWall-name, text: greatWall, x: 128.4, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: archBridge-name, text: archBridge, x: 150, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: lantern-name, text: lantern, x: 171.6, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: panda-name, text: panda, x: 193.2, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: dumplings-name, text: dumplings, x: 214.8, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: teapot-name, text: teapot, x: 236.4, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: cathedral-name, text: cathedral, x: 258, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: europeanCastle-name, text: europeanCastle, x: 279.6, y: 146.1, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: windmill-name, text: windmill, x: 20.4, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: romanArch-name, text: romanArch, x: 42, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: vineyard-name, text: vineyard, x: 63.6, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: oliveTree-name, text: oliveTree, x: 85.2, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: cheeseWine-name, text: cheeseWine, x: 106.8, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: palmTree-name, text: palmTree, x: 128.4, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: volcano-name, text: volcano, x: 150, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: waterfall-name, text: waterfall, x: 171.6, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: train-name, text: train, x: 193.2, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: ship-name, text: ship, x: 214.8, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: hotAirBalloon-name, text: hotAirBalloon, x: 236.4, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: fish-name, text: fish, x: 258, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+  - { id: yurt-name, text: yurt, x: 279.6, y: 180.6, size: 1.75, face: sans, align: center, fixed: true }
+layout:
+  autoPlace: false
+  avoidOverlap: false
