@@ -1,0 +1,94 @@
+# Demo plate for the hero: "draw me a map of Japan".
+# Authored with the kit's own loop: inspect -> spec -> fast render + diagnostics -> fix -> HD.
+schemaVersion: 1
+
+meta:
+  id: japan
+  title: 日本 · JAPAN
+  lang: ja
+  seed: japan-plate-1
+
+canvas:
+  w: 220
+  h: 200
+  ppm: 7
+  border: false          # the page map frames this plate with a kit inset box
+
+style:
+  preset: vintage-atlas
+
+geo:
+  fit:
+    target: Japan
+    margin: 4
+    frame: [58, 8, 214, 192]   # keep the continent out of the plate
+  focus: [Japan]
+  admin1:
+    country: Japan
+  waterlines: true
+
+layers:
+  rivers:
+    auto: true
+    maxRank: 6
+  lakes:
+    auto: true
+  mountains:
+    auto: true
+    scale: 0.8
+  cities:
+    # manual so that only Tokyo gets the capital symbol; labels are pinned by hand
+    - { id: c-tokyo, name: 東京都, subtext: Tokyo, lon: 139.69, lat: 35.69, capital: true, size: 3.5, dx: -6.5, dy: -7.0, labelFixed: true, priority: 85, subFace: serif-bold, secondarySize: 2.2, secondaryColor: '#7d2a22' }
+    - { id: c-osaka, name: 大阪市, subtext: Ōsaka, lon: 135.50, lat: 34.69, size: 2.9, dx: -7.5, dy: -2.6, labelFixed: true, priority: 75, subFace: serif-bold, secondarySize: 1.9, secondaryColor: '#3b302a' }
+    - { id: c-nagoya, name: 名古屋市, subtext: Nagoya, lon: 136.91, lat: 35.18, size: 2.7, dx: 1.5, dy: -3.2, labelFixed: true, priority: 72, subFace: serif-bold, secondarySize: 1.8, secondaryColor: '#3b302a' }
+    - { id: c-sapporo, name: 札幌市, subtext: Sapporo, lon: 141.35, lat: 43.06, size: 2.7, dx: -8.5, dy: -2.6, labelFixed: true, priority: 72, subFace: serif-bold, secondarySize: 1.8, secondaryColor: '#3b302a' }
+    - { id: c-fukuoka, name: 福岡市, subtext: Fukuoka, lon: 130.40, lat: 33.59, size: 2.7, dx: -8.0, dy: -2.4, labelFixed: true, priority: 72, subFace: serif-bold, secondarySize: 1.8, secondaryColor: '#3b302a' }
+  routes:
+    - pts: [[139.69, 35.69], [136.91, 35.18], [135.50, 34.69], [132.46, 34.39]]
+  waves:
+    - { x: 150, y: 150, scale: 1.0, count: 2 }
+    - { x: 60, y: 170, scale: 0.9, count: 2 }
+
+elements:
+  - { id: el-fuji, type: mountain, lon: 138.73, lat: 35.36, scale: 0.62, priority: 70 }
+  - { id: el-torii, type: torii, lon: 132.32, lat: 34.30, scale: 0.62, priority: 66 }
+  - { id: el-tower, type: tokyoTower, lon: 139.95, lat: 35.45, scale: 0.5, priority: 64 }
+  - { id: el-castle, type: castle, lon: 134.69, lat: 34.84, scale: 0.52, priority: 62 }
+  - { id: el-onsen, type: onsen, lon: 138.2, lat: 36.9, scale: 0.5, priority: 56 }
+  - { id: el-sakura, type: sakura, lon: 140.6, lat: 38.6, scale: 0.7, priority: 55 }
+  - { id: el-sushi, type: sushi, lon: 141.6, lat: 34.3, scale: 0.85, priority: 58 }
+  - { id: el-daruma, type: daruma, lon: 136.2, lat: 37.6, scale: 0.65, priority: 52 }
+  - { id: el-sailboat, type: sailboat, lon: 133.4, lat: 33.3, scale: 0.6, priority: 55 }
+  - { id: el-crane, type: crane, lon: 142.8, lat: 43.2, scale: 0.8, priority: 55 }
+  - { id: el-koi, type: koi, lon: 136.6, lat: 32.4, scale: 0.9, priority: 50 }
+  - { id: el-whale, type: whale, lon: 143.4, lat: 37.6, scale: 0.55, priority: 52 }
+
+labels:
+  - { id: lbl-seajapan, kind: sea, text: 日本海, subtext: Sea of Japan, lon: 134.6, lat: 40.2, size: 3.4, priority: 50 }
+  - { id: lbl-pacific, kind: sea, text: 太平洋, subtext: Pacific Ocean, lon: 143.0, lat: 32.4, size: 3.4, priority: 50 }
+  - { id: lbl-seto, kind: sea, text: 瀬戸内海, lon: 133.2, lat: 34.15, size: 2.2, priority: 40 }
+
+compass:
+  placement: auto
+  r: 7
+  preferredCorners: [bottom-right, top-right]
+
+cartouche:
+  placement: auto
+  preferredCorners: [top-left, bottom-left]
+  w: 74
+  h: 40
+  country: 日本
+  subtitle: JAPAN · 日本列島
+  flag: JPN
+  lang: ja
+  capital: 東京 Tokyo
+  language: 日本語
+  facts:
+    - "名所: 富士山 · 厳島神社"
+    - "食: 寿司 · 天ぷら"
+
+layout:
+  autoPlace: true
+  avoidOverlap: true
+  padding: 1.5

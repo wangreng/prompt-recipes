@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>handdrawn-map-kit — hand-drawn maps, drawn by your agent</title>
+<meta name="description" content="handdrawn-map-kit is a Node.js engine for hand-drawn illustrated cultural maps. An agent writes a YAML spec; the kit draws real Natural Earth geography, 65 icons and CJK lettering, then reports layout diagnostics.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main class="chart" id="chart">
+
+  <picture>
+    <source media="(max-width: 1079px)" srcset="map-mobile.webp">
+    <img class="chart__map" src="map-desktop.webp" alt="" width="1800" height="5994">
+  </picture>
+
+  <h1 class="sr">handdrawn-map-kit — hand-drawn maps, drawn by your agent.</h1>
+
+  <!-- ───────────── hero ───────────── -->
+  <section id="hero" class="b hero" style="--dx:23;--dy:117;--dw:130;--mx:13;--my:104;--mw:74">
+    <p class="lede"><b>handdrawn-map-kit</b> is a Node.js engine for hand-drawn illustrated cultural maps.
+      An agent writes a YAML spec; the kit draws real Natural Earth geography, 65 hand-drawn icons and CJK
+      lettering, then reports layout diagnostics the agent can fix.</p>
+    <p class="meta">Node ≥ 20 · MIT · 2 runtime dependencies</p>
+  </section>
+
+  <figure id="plate" class="b plate" style="--dx:181.1;--dy:55.1;--dw:107.8;--mx:13.1;--my:208.1;--mw:73.8">
+    <img src="japan.webp" alt="Hand-drawn cultural map of Japan rendered by handdrawn-map-kit: 47 prefectures, cities in Japanese and English, icons for Mount Fuji, a torii gate, a castle, sushi and a whale." width="1540" height="1400">
+    <figcaption><b>Plate I · Japan</b> — 94 lines of YAML.
+      29 items, 0 overlaps, 0 out of bounds.</figcaption>
+  </figure>
+
+  <!-- ───────────── copy for your agent ───────────── -->
+  <section id="agent" class="b agent" style="--dx:22;--dy:184;--dw:256;--mx:13;--my:316;--mw:74">
+    <div class="agent__intro">
+      <h2>Copy for your agent</h2>
+      <p>Paste this into Claude Code, Codex or Cursor. It clones the kit, installs its
+        <code>SKILL.md</code> where your agent looks for skills, and renders a first map with diagnostics.</p>
+      <button class="copy" data-target="agent-prompt">Copy prompt</button>
+      <p class="meta agent__alt">Already set up? Just ask:
+        <button class="chip" data-text="Draw me a map of Japan.">“Draw me a map of Japan.”</button>
+      </p>
+    </div>
+    <pre class="agent__prompt" id="agent-prompt"><code>Set up handdrawn-map-kit, then draw a map with it.
+
+1. git clone https://github.com/wangreng/handdrawn-map-kit
+   cd handdrawn-map-kit &amp;&amp; npm ci
+2. Install its SKILL.md as a skill, where the agent I use looks for skills:
+   Claude Code  ~/.claude/skills/handdrawn-map-kit/SKILL.md
+   Codex        ~/.agents/skills/handdrawn-map-kit/SKILL.md
+   Cursor       ~/.cursor/skills/handdrawn-map-kit/SKILL.md
+3. npx handdrawn-map inspect \
+     elements --json
+4. npx handdrawn-map render \
+     examples/specs/italy.yaml \
+     -o out/italy.png --fast \
+     --auto-layout --diagnostics -
+   Fix whatever the diagnostics report, then draw me a map of the place I name next.</code></pre>
+  </section>
+
+  <!-- ───────────── the agent loop ───────────── -->
+  <section id="step1" class="b step" style="--dx:20;--dy:305;--dw:70;--mx:13;--my:590;--mw:74">
+    <pre><code>npx handdrawn-map inspect \
+  countries japan --json
+npx handdrawn-map inspect \
+  elements --json</code></pre>
+    <p>Ask the kit what it knows: real country codes, cities, rivers, icons and fonts, so nothing is invented.</p>
+  </section>
+
+  <section id="step2" class="b step" style="--dx:115;--dy:305;--dw:70;--mx:13;--my:653;--mw:74">
+    <pre><code>geo:
+  fit: { target: Japan }
+elements:
+  - type: torii
+    lon: 132.32
+    lat: 34.30</code></pre>
+    <p>Write the map as data: canvas, geography, layers, icons, labels, cartouche. YAML or JSON.</p>
+  </section>
+
+  <section id="step3" class="b step" style="--dx:210;--dy:305;--dw:70;--mx:13;--my:715;--mw:74">
+    <pre><code>npx handdrawn-map inspect \
+  spec japan.yaml --json</code></pre>
+    <p>Plan without drawing: schema check, projection and the first layout report, in milliseconds.</p>
+  </section>
+
+  <section id="step4" class="b step" style="--dx:115;--dy:378;--dw:70;--mx:13;--my:782;--mw:74">
+    <pre><code>npx handdrawn-map render \
+  japan.yaml -o out/japan.png \
+  --fast --auto-layout \
+  --diagnostics -</code></pre>
+    <p>Render fast and read the report: every item’s box in millimetres.</p>
+    <pre class="diag"><code>"summary": {
+  "totalItems": 29,
+  "overlapCount": 0,
+  "outOfBoundsCount": 0
+}</code></pre>
+  </section>
+
+  <section id="step5" class="b step" style="--dx:210;--dy:378;--dw:70;--mx:13;--my:869;--mw:74">
+    <p>Not zero? Move the colliding item, or lower its <code>priority</code>, and render again.
+      When both counts are zero, draw the final plate with <code>--hd</code>.</p>
+    <pre><code>npx handdrawn-map render \
+  japan.yaml -o out/japan.png --hd</code></pre>
+  </section>
+
+  <!-- ───────────── what is in the kit ───────────── -->
+  <section id="fact-geo" class="b fact" style="--dx:20;--dy:479;--dw:112;--mx:13;--my:958;--mw:74">
+    <h3>Real geography</h3>
+    <p>Natural Earth is bundled, so an agent names places instead of guessing coordinates.</p>
+    <ul class="counts">
+      <li><b>242</b> countries</li>
+      <li><b>4,589</b> admin-1 regions in <b>251</b> countries</li>
+      <li><b>461</b> rivers · <b>412</b> lakes</li>
+      <li><b>1,251</b> populated places, with zh / ja / ko names</li>
+      <li><b>81</b> peaks · <b>259</b> mountain ranges</li>
+    </ul>
+  </section>
+
+  <section id="fact-ill" class="b fact" style="--dx:158;--dy:479;--dw:122;--mx:13;--my:1071;--mw:74">
+    <h3>65 illustrations</h3>
+    <p>Landmarks, animals, food, transport and nature icons, each reporting its bounding box in millimetres,
+      plus a parameterized hand-drawn person with 10 poses. Custom landmarks go in as inline SVG and are drawn
+      by the same pencil and wash engine.</p>
+    <img class="sheet" src="elements.webp" alt="All 65 built-in illustrations of handdrawn-map-kit, drawn in a grid with their names." width="1800" height="1200">
+  </section>
+
+  <section id="fact-styles" class="b fact styles" style="--dx:20;--dy:619;--dw:260;--mx:13;--my:1208;--mw:74">
+    <h3>10 style presets</h3>
+    <p>One option re-renders the whole map — palette, strokes, fills, border and icons.</p>
+    <div class="thumbs">
+      <figure><img src="style-blueprint.webp" alt="Italy map in blueprint style" width="900" height="600"><figcaption>blueprint</figcaption></figure>
+      <figure><img src="style-gouache-stage.webp" alt="Italy map in gouache-stage style" width="900" height="600"><figcaption>gouache-stage</figcaption></figure>
+      <figure><img src="style-ink-wash.webp" alt="Sichuan map in ink-wash style" width="900" height="600"><figcaption>ink-wash</figcaption></figure>
+      <figure><img src="style-editorial-infographic.webp" alt="Italy map in editorial-infographic style" width="900" height="600"><figcaption>editorial-infographic</figcaption></figure>
+      <figure><img src="style-collage-atlas.webp" alt="Italy map in collage-atlas style" width="900" height="600"><figcaption>collage-atlas</figcaption></figure>
+      <figure><img src="style-anno-scroll.webp" alt="Italy map in anno-scroll style" width="900" height="600"><figcaption>anno-scroll</figcaption></figure>
+    </div>
+    <p class="meta">Also: vintage-atlas · nocturne · watercolor-field · paper-relief</p>
+  </section>
+
+  <section id="fact-type" class="b fact small" style="--dx:20;--dy:701;--dw:70;--mx:13;--my:1327;--mw:74">
+    <h3>Type that behaves</h3>
+    <p>Bundled ZCOOL XiaoWei for CJK, mixed-script labels, bilingual stacked names, text on a curve, rotated region names.</p>
+  </section>
+  <section id="fact-layout" class="b fact small" style="--dx:115;--dy:701;--dw:70;--mx:13;--my:1370;--mw:74">
+    <h3>Layout that reports</h3>
+    <p><code>placement: auto</code> puts the cartouche and compass in open sea. Collision avoidance nudges labels by priority. <code>--diagnostics</code> returns every box in mm.</p>
+  </section>
+  <section id="fact-deps" class="b fact small" style="--dx:210;--dy:701;--dw:70;--mx:13;--my:1419;--mw:74">
+    <h3>Two dependencies</h3>
+    <p><code>@napi-rs/canvas</code> for rasterizing and <code>js-yaml</code> for specs. No browser, no headless Chrome, no Python.</p>
+  </section>
+
+  <!-- ───────────── showcase ───────────── -->
+  <section id="card1" class="b card" style="--dx:20;--dy:781;--dw:70;--mx:13;--my:1491;--mw:74">
+    <img src="style-blueprint.webp" alt="Italy rendered in blueprint style" width="900" height="600">
+    <p class="ask">“Draw me a map of Italy in blueprint style.”</p>
+    <button class="chip" data-text="Draw me a map of Italy in blueprint style.">Copy</button>
+    <pre><code>npx handdrawn-map render \
+  examples/specs/italy.yaml \
+  --style blueprint --fast \
+  --auto-layout</code></pre>
+  </section>
+  <section id="card2" class="b card" style="--dx:115;--dy:781;--dw:70;--mx:13;--my:1606;--mw:74">
+    <img src="style-ink-wash.webp" alt="Sichuan rendered in ink-wash style" width="900" height="600">
+    <p class="ask">“Draw me a map of Sichuan in ink-wash style.”</p>
+    <button class="chip" data-text="Draw me a map of Sichuan in ink-wash style.">Copy</button>
+    <pre><code>npx handdrawn-map render \
+  examples/specs/sichuan.yaml \
+  --style ink-wash --fast \
+  --auto-layout</code></pre>
+  </section>
+  <section id="card3" class="b card" style="--dx:210;--dy:781;--dw:70;--mx:13;--my:1725;--mw:74">
+    <img src="style-anno-scroll.webp" alt="Italy rendered in anno-scroll style" width="900" height="600">
+    <p class="ask">“Draw me a map of Italy like an old scroll.”</p>
+    <button class="chip" data-text="Draw me a map of Italy like an old scroll.">Copy</button>
+    <pre><code>npx handdrawn-map render \
+  examples/specs/italy.yaml \
+  --style anno-scroll --fast \
+  --auto-layout</code></pre>
+  </section>
+
+  <!-- ───────────── quick start ───────────── -->
+  <section id="quick" class="b quick" style="--dx:20;--dy:893;--dw:122;--mx:13;--my:1842;--mw:74">
+    <h3>Quick start, by hand</h3>
+    <pre><code>npm install github:wangreng/handdrawn-map-kit
+npx handdrawn-map inspect \
+  elements --json
+npx handdrawn-map render \
+  examples/specs/italy.yaml \
+  -o out/italy.png --fast \
+  --auto-layout --diagnostics -</code></pre>
+    <p>Or as a library:</p>
+    <pre><code>const { createMap } = require('handdrawn-map-kit')</code></pre>
+  </section>
+
+  <section id="made" class="b made" style="--dx:166;--dy:893;--dw:114;--mx:13;--my:1944;--mw:74">
+    <h3>How this page was made</h3>
+    <p>This page is one map. Every island you are reading on, the compass, the plates and the lettering
+      were drawn by handdrawn-map-kit from the YAML specs next to it.</p>
+    <pre><code>./build.sh</code></pre>
+    <p class="meta">10 renders · 6 specs · 31.7 megapixels</p>
+  </section>
+
+  <footer id="colophon" class="b colophon" style="--dx:20;--dy:976;--dw:260;--mx:13;--my:2048;--mw:74">
+    <p>MIT licensed. Geography: Natural Earth (public domain). CJK type: ZCOOL XiaoWei (SIL OFL 1.1).
+      Dry-media engine and Latin fonts: statechart-art (MIT).
+      <a href="https://github.com/wangreng/handdrawn-map-kit">github.com/wangreng/handdrawn-map-kit</a></p>
+  </footer>
+
+</main>
+<script src="site.js"></script>
+</body>
+</html>
